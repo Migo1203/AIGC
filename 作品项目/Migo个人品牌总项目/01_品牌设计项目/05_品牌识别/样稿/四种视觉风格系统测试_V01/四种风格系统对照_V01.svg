@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1000" viewBox="0 0 1500 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Migo 四种视觉风格系统测试 V01</title>
+  <desc id="desc">3比2总画布内以2乘2排列四个16比10风格画面：海报感、品牌感、编辑排版感、社交媒体设计感。</desc>
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#102342" opacity=".23"/></pattern>
+    <pattern id="microgrid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0v18" fill="none" stroke="#F5EEDA" stroke-width="1" opacity=".19"/></pattern>
+    <clipPath id="cropA"><rect x="110" y="85" width="600" height="375"/></clipPath>
+    <clipPath id="cropB"><rect x="790" y="85" width="600" height="375"/></clipPath>
+    <clipPath id="cropC"><rect x="110" y="540" width="600" height="375"/></clipPath>
+    <clipPath id="cropD"><rect x="790" y="540" width="600" height="375"/></clipPath>
+  </defs>
+  <rect width="1500" height="1000" fill="#F7F7F5"/>
+
+  <!-- 01 Poster-led: loud type, vivid ground, compressed message -->
+  <g clip-path="url(#cropA)">
+    <rect x="110" y="85" width="600" height="375" fill="#F05B3D"/>
+    <path d="M110 85h600v375H110z" fill="url(#microgrid)" opacity=".28"/>
+    <text x="138" y="119" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2.2" fill="#171A1B">MIGO / INDEPENDENT CREATIVE PRACTICE</text>
+    <path d="M138 133h544" stroke="#171A1B" stroke-width="1.2"/>
+    <text x="136" y="207" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="54" font-weight="900" letter-spacing="-2.5" fill="#171A1B">用设计的眼光</text>
+    <text x="136" y="267" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="54" font-weight="900" letter-spacing="-2.5" fill="#171A1B">观察世界</text>
+    <rect x="503" y="221" width="19" height="19" fill="#1848E8"/>
+    <text x="137" y="310" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#171A1B">用创造的方式表达想法。</text>
+    <g transform="translate(570 290)">
+      <path d="M0 31h65M32 0v65" stroke="#171A1B" stroke-width="2"/>
+      <rect x="23" y="22" width="19" height="19" fill="#F7F0DF"/>
+      <rect x="28" y="27" width="9" height="9" fill="#1848E8"/>
+      <circle cx="65" cy="31" r="4" fill="#171A1B"/>
+    </g>
+    <rect x="138" y="346" width="544" height="1" fill="#171A1B" opacity=".7"/>
+    <text x="138" y="377" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.6" fill="#171A1B">THINK CLEARLY.</text>
+    <text x="138" y="398" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.6" fill="#171A1B">CREATE DIFFERENTLY.</text>
+    <text x="682" y="398" text-anchor="end" font-family="monospace" font-size="12" fill="#171A1B">01 / POSTER</text>
+  </g>
+
+  <!-- 02 Brand-led: ownable lockup, controlled palette, recurring device -->
+  <g clip-path="url(#cropB)">
+    <rect x="790" y="85" width="600" height="375" fill="#172238"/>
+    <rect x="790" y="85" width="600" height="375" fill="url(#dots)" opacity=".48"/>
+    <text x="824" y="121" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2.2" fill="#F5F1E8">MIGO / BRAND STUDY</text>
+    <text x="1358" y="121" text-anchor="end" font-family="monospace" font-size="12" fill="#C5CDD6">02 — 04</text>
+    <path d="M824 137h532" stroke="#617087"/>
+    <text x="824" y="244" font-family="Arial, sans-serif" font-size="101" font-weight="800" letter-spacing="-8" fill="#F5F1E8">migo</text>
+    <circle cx="1108" cy="229" r="9" fill="#F6B34A"/>
+    <rect x="1181" y="169" width="110" height="110" fill="#2459F4"/>
+    <path d="M1198 251V195h56v56z" fill="none" stroke="#F5F1E8" stroke-width="2"/>
+    <circle cx="1226" cy="223" r="6" fill="#F6B34A"/>
+    <path d="M1226 201v44m-22-22h44" stroke="#F5F1E8" stroke-width="1.5" opacity=".8"/>
+    <text x="824" y="301" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700" fill="#F5F1E8">清晰思考，创造不同。</text>
+    <text x="824" y="329" font-family="Arial, sans-serif" font-size="13" letter-spacing=".5" fill="#BBC4D1">Think Clearly. Create Differently.</text>
+    <path d="M824 352h532" stroke="#617087"/>
+    <text x="824" y="381" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="13" fill="#D8DEE5">以观察和思考为起点，让想法成为表达。</text>
+    <text x="1356" y="421" text-anchor="end" font-family="monospace" font-size="11" letter-spacing="1.3" fill="#F6B34A">OBSERVE · THINK · CREATE</text>
+  </g>
+
+  <!-- 03 Editorial: typographic hierarchy, whitespace, folio and marginalia -->
+  <g clip-path="url(#cropC)">
+    <rect x="110" y="540" width="600" height="375" fill="#F2EFE7"/>
+    <text x="145" y="576" font-family="Georgia, Noto Serif SC, serif" font-size="12" font-style="italic" letter-spacing="1.1" fill="#496D56">MIGO — FIELD NOTES</text>
+    <text x="674" y="576" text-anchor="end" font-family="monospace" font-size="11" fill="#74756E">VOL. 01 / 2026</text>
+    <path d="M145 590h529" stroke="#77786F" stroke-width=".8"/>
+    <text x="145" y="632" font-family="monospace" font-size="12" letter-spacing="1.4" fill="#496D56">01  /  OBSERVATION</text>
+    <text x="142" y="698" font-family="Noto Serif SC, SimSun, serif" font-size="47" font-weight="600" letter-spacing="-1.2" fill="#222622">用设计的眼光</text>
+    <text x="142" y="752" font-family="Noto Serif SC, SimSun, serif" font-size="47" font-weight="600" letter-spacing="-1.2" fill="#222622">观察世界。</text>
+    <path d="M148 777h30" stroke="#D07B51" stroke-width="3"/>
+    <text x="145" y="806" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="14" fill="#4E514C">从一个细节出发，找到值得表达的想法。</text>
+    <text x="145" y="829" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="14" fill="#4E514C">再用创造，把它变成别人能看见的东西。</text>
+    <path d="M145 853h529" stroke="#77786F" stroke-width=".8"/>
+    <text x="145" y="883" font-family="Georgia, serif" font-size="12" font-style="italic" fill="#496D56">Think Clearly. Create Differently.</text>
+    <text x="674" y="883" text-anchor="end" font-family="monospace" font-size="11" fill="#74756E">MIGO / 001</text>
+    <path d="M644 631v183" stroke="#B5B4AA" stroke-width=".8"/>
+    <text x="658" y="665" font-family="monospace" font-size="9" letter-spacing="1" fill="#77786F" transform="rotate(90 658 665)">NOTICE · QUESTION · MAKE</text>
+  </g>
+
+  <!-- 04 Social-first: channel/series label, thumb-stopping hook, swipe cue -->
+  <g clip-path="url(#cropD)">
+    <rect x="790" y="540" width="600" height="375" fill="#D7F05B"/>
+    <path d="M790 540h600v375H790z" fill="url(#dots)" opacity=".38"/>
+    <rect x="812" y="559" width="556" height="337" rx="17" fill="#FBF9F0"/>
+    <circle cx="847" cy="592" r="15" fill="#1848E8"/>
+    <path d="M840 592h14m-7-7v14" stroke="#FBF9F0" stroke-width="2"/>
+    <text x="873" y="588" font-family="Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="1" fill="#172238">MIGO OBSERVES</text>
+    <text x="873" y="604" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="10" fill="#73766A">观察与灵感 · 创意记录</text>
+    <rect x="1307" y="574" width="39" height="23" rx="11.5" fill="#172238"/>
+    <text x="1326.5" y="590" text-anchor="middle" font-family="monospace" font-size="10" fill="#FBF9F0">01/05</text>
+    <path d="M836 626h508" stroke="#D8D8CC"/>
+    <text x="840" y="675" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="39" font-weight="900" letter-spacing="-1.4" fill="#172238">世界值得</text>
+    <text x="840" y="721" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="39" font-weight="900" letter-spacing="-1.4" fill="#172238">仔细观察。</text>
+    <rect x="1170" y="654" width="128" height="102" fill="#1848E8"/>
+    <g fill="#D7F05B">
+      <rect x="1186" y="670" width="17" height="17"/><rect x="1207" y="670" width="17" height="17"/><rect x="1228" y="670" width="17" height="17"/><rect x="1249" y="670" width="17" height="17"/>
+      <rect x="1186" y="691" width="17" height="17"/><rect x="1207" y="691" width="17" height="17"/><rect x="1249" y="691" width="17" height="17"/>
+      <rect x="1186" y="712" width="17" height="17"/><rect x="1228" y="712" width="17" height="17"/><rect x="1249" y="712" width="17" height="17"/>
+    </g>
+    <text x="840" y="762" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="13" fill="#5B6058">用设计的眼光观察世界，用创造的方式表达想法。</text>
+    <path d="M840 784h504" stroke="#D8D8CC"/>
+    <text x="840" y="820" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#172238">MIGO / THINK CLEARLY. CREATE DIFFERENTLY.</text>
+    <text x="840" y="856" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="12" fill="#73766A">保存这条观察，继续看下一张</text>
+    <path d="M1314 849h26m-7-7 7 7-7 7" stroke="#1848E8" stroke-width="2" fill="none"/>
+    <g fill="#CBCFC0"><circle cx="1310" cy="875" r="3"/><circle cx="1322" cy="875" r="3"/><circle cx="1334" cy="875" r="3"/></g><circle cx="1346" cy="875" r="3" fill="#1848E8"/>
+  </g>
+
+  <!-- Thin neutral frames are guides for comparing four equal 16:10 compositions. -->
+  <g fill="none" stroke="#D1D2CD" stroke-width="1">
+    <rect x="110.5" y="85.5" width="599" height="374"/>
+    <rect x="790.5" y="85.5" width="599" height="374"/>
+    <rect x="110.5" y="540.5" width="599" height="374"/>
+    <rect x="790.5" y="540.5" width="599" height="374"/>
+  </g>
+</svg>
