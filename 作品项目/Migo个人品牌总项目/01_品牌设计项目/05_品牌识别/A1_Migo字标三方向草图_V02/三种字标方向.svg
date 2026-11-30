@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1120" viewBox="0 0 1800 1120" role="img" aria-labelledby="title desc">
+<title id="title">Migo wordmark exploration V02</title><desc id="desc">Three readable black and white wordmark mechanisms: lowercase type-led, uppercase geometric, and lowercase with a separate editorial curve.</desc>
+<rect width="1800" height="1120" fill="#f4f4f1"/>
+<g fill="#171816" font-family="Arial, Helvetica, sans-serif">
+ <text x="72" y="78" font-size="18" letter-spacing="3" font-family="Arial, sans-serif">MIGO / A1 WORDMARK EXPLORATION / V02</text>
+ <text x="72" y="140" font-size="46" font-weight="700">Three readable directions.</text>
+ <text x="72" y="180" font-size="19" fill="#666861">Structure first. Compare the identity mechanism—not damaged letterforms.</text>
+</g>
+<g fill="#fff"><rect x="72" y="220" width="520" height="790" rx="4"/><rect x="640" y="220" width="520" height="790" rx="4"/><rect x="1208" y="220" width="520" height="790" rx="4"/></g>
+<g fill="#171816" font-family="Arial, Helvetica, sans-serif">
+ <text x="104" y="270" font-size="16" letter-spacing="2">01 / TYPE-LED</text><text x="104" y="310" font-size="23" font-weight="700">Lowercase, confident, direct</text>
+ <text x="672" y="270" font-size="16" letter-spacing="2">02 / CASE &amp; SPACING</text><text x="672" y="310" font-size="23" font-weight="700">Uppercase, measured, modular</text>
+ <text x="1240" y="270" font-size="16" letter-spacing="2">03 / MOTION-LED</text><text x="1240" y="310" font-size="23" font-weight="700">A clear name with a moving trace</text>
+</g>
+<g stroke="#d6d7d2" stroke-width="1"><path d="M104 575H560M672 575H1128M1240 575H1696"/><path d="M104 420H560M672 420H1128M1240 420H1696"/></g>
+<text x="332" y="550" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="176" font-weight="700" letter-spacing="-12" fill="#171816">migo</text>
+<text x="900" y="550" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="126" font-weight="700" letter-spacing="9" fill="#171816">MIGO</text>
+<text x="1468" y="550" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="162" font-weight="600" letter-spacing="-9" fill="#171816">migo</text>
+<path d="M1373 625 C1410 670 1500 670 1570 642 C1600 630 1620 615 1638 600" fill="none" stroke="#171816" stroke-width="4" stroke-linecap="round"/><circle cx="1373" cy="625" r="6" fill="#171816"/><circle cx="1638" cy="600" r="6" fill="#171816"/>
+<g stroke="#e0e1dc" stroke-width="1"><path d="M104 680H560M672 680H1128M1240 680H1696"/></g>
+<g fill="#333530" font-family="Arial, Helvetica, sans-serif" font-size="17">
+ <text x="104" y="722"><tspan font-weight="700">What changes:</tspan><tspan> bold weight + compact spacing.</tspan></text><text x="104" y="752"><tspan font-weight="700">Readability:</tspan><tspan> kept intentionally familiar.</tspan></text><text x="104" y="782"><tspan font-weight="700">Watch for:</tspan><tspan> becoming generic without craft.</tspan></text>
+ <text x="672" y="722"><tspan font-weight="700">What changes:</tspan><tspan> uppercase + open tracking.</tspan></text><text x="672" y="752"><tspan font-weight="700">Readability:</tspan><tspan> stable, distinct silhouette.</tspan></text><text x="672" y="782"><tspan font-weight="700">Watch for:</tspan><tspan> feeling too technical or rigid.</tspan></text>
+ <text x="1240" y="722"><tspan font-weight="700">What changes:</tspan><tspan> a separate curve adds motion.</tspan></text><text x="1240" y="752"><tspan font-weight="700">Readability:</tspan><tspan> letters stay untouched.</tspan></text><text x="1240" y="782"><tspan font-weight="700">Watch for:</tspan><tspan> curve must earn its place.</tspan></text>
+</g>
+<g fill="#171816" font-family="Arial, Helvetica, sans-serif">
+ <text x="104" y="846" font-size="13" letter-spacing="1.5" fill="#777971">SMALL-SIZE CHECK / WORDMARK AT 24 PX APPROX.</text><text x="104" y="904" font-size="24" font-weight="700" letter-spacing="-1.5">migo</text>
+ <text x="672" y="846" font-size="13" letter-spacing="1.5" fill="#777971">SMALL-SIZE CHECK / WORDMARK AT 24 PX APPROX.</text><text x="672" y="904" font-size="23" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="1">MIGO</text>
+ <text x="1240" y="846" font-size="13" letter-spacing="1.5" fill="#777971">SMALL-SIZE CHECK / NAME WITHOUT TRACE</text><text x="1240" y="904" font-size="24" font-weight="600" letter-spacing="-1.2">migo</text>
+</g>
+<g fill="#6a6c65" font-family="Arial, Helvetica, sans-serif" font-size="15"><text x="72" y="1062">Exploration only · Black &amp; white · Type is editable SVG text; final typeface and custom outlines remain undecided.</text><text x="1728" y="1062" text-anchor="end">MIGO / 2026</text></g>
+</svg>
