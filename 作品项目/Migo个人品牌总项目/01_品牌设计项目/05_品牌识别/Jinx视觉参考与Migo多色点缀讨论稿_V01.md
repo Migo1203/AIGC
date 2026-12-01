@@ -34,6 +34,14 @@ Migo 已明确：喜欢的是**蓝和玫红撞在一起的那一瞬间**，而�
 
 ![Riot 14.24 版本说明的 Arcane Fractured Jinx 皮肤原画](https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/5be4ff13be136c160efcba86bcb8d02459cdcc76-1920x950.jpg?w=1200)
 
+### 补充参考｜与截图一致的官方带兜帽版
+
+**原出处：** [《英雄联盟》官网 Jinx 英雄页 → Available Skins → Arcane Fractured Jinx](https://www.leagueoflegends.com/en-us/champions/jinx/)。官网的皮肤轮播直接引用 Riot Games 的 [Data Dragon 官方原图（1215 × 717）](https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Jinx_60.jpg)。已对照截图中的紫白尖齿兜帽、肩上的黄绿星形涂绘和前景的绿色武器部件，构图一致。下图直接嵌入 Riot 的无小红书水印文件，不使用转发截图。
+
+[![Riot Games 官方原画：破碎者金克丝带兜帽版](https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Jinx_60.jpg)](https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Jinx_60.jpg)
+
+**版本区分：** 上面的无兜帽图来自 2024 年 14.24 版本公告，保留用于对照；带兜帽图是截至 2026-12-01 英雄页链接的静态原画。两图除了兜帽，前景武器也从偏紫红变为更明显的绿色，肩部增加了醒目的黄绿笔迹。下表描述的是上面 14.24 版本公告里的图。带兜帽图可另用来研究蓝与玫红并置时，绿与黄怎样通过不同的面积和位置进入画面；这不是游戏实机截图，也不据此判定这些原画改动由 2025 年 [25.23 实机视觉更新](https://www.leagueoflegends.com/en-us/news/game-updates/patch-25-23-notes/#patch-arcane-anniversary)首次引入。
+
 | 实际可见的处理 | 值得研究的设计逻辑 | Migo 怎么用，不怎么用 |
 | --- | --- | --- |
 | 原画中央是蓝发的角色剪影、偏白的逆光和青蓝边光，前景有紫红色零件；左侧出现青蓝底、玫红与绿黄小记号；右侧则偏暖琥珀。 | 颜色同时组织人物、不同场景及局部动势。蓝与玫红在左侧相邻亮点和中心叠层上发生关系，但主角之所以突出，还因为中央明暗差、轮廓和前景遮挡，不只是冷暖。 | 可借「两个亮色在一个位置会合」、借边界与遮挡强化画板层次。不要把整张原画的彩光、三联构图和每个状态连带照搬。 |
@@ -65,4 +73,4 @@ Migo 已明确：喜欢的是**蓝和玫红撞在一起的那一瞬间**，而�
 
 **待确认：** 蓝与玫红的接触形式与大小关系；荧光绿／黄分别在哪些触点有用；偏中性炭黑和深蓝灰哪个更能托出亮蓝；是否需要一个能离开深底的版本。未选最终色值、比例或方案。不把 Jinx 或 Fortiche 素材纳入 Migo 的公开应用，也不改 NED 等独立案例的 VI。
 
-**资料范围与可信度：** 2026-12-01 查阅 Fortiche、Netflix 与 Riot 的公开页面和两张主要参考图，以主创访谈、版本说明、开发说明为一手依据。ArtStation 链接是创作者作品集入口，本轮核对公开检索条目与封面；不将其当作官方发布套件，也未量测剧集或皮肤的 HEX。本文外链展示原出处图片供研究，不在仓库复制第三方图包或授予使用权。
+**资料范围与可信度：** 2026-12-01 查阅 Fortiche、Netflix 与 Riot 的公开页面和主要参考图（含 Riot 的两版皮肤原画），以主创访谈、版本说明、开发说明为一手依据。ArtStation 链接是创作者作品集入口，本轮核对公开检索条目与封面；不将其当作官方发布套件，也未量测剧集或皮肤的 HEX。本文外链展示原出处图片供研究，不在仓库复制第三方图包或授予使用权。
