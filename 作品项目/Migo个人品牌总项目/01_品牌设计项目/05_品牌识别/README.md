@@ -1,6 +1,10 @@
 # Phase 4–5｜品牌识别入口
 
-## 当前审阅：Project A 主视觉封面 V01
+## 当前审阅：平面宇宙概念情绪板 V01
+
+[新母题设定与设计取舍](数位板里的平面宇宙_讨论稿_V01.md) · [三张沉浸图与三张局部拼贴](平面宇宙情绪板_V01/README.md)。V02 封面暂停；当前只审阅空间、像素质感与画板边界。
+
+## 已有稿件：Project A 主视觉封面 V01
 
 [封面预览与设计说明](Project_A主视觉封面_V01/README.md) · [PNG](Project_A主视觉封面_V01/PA-Key-Visual-V01.png) · [可编辑 SVG](Project_A主视觉封面_V01/PA-Key-Visual-V01.svg)。独立 PA 案例封面首稿，不接网站；品牌视觉未定稿。
 
