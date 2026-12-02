@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN" data-type="experience">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Migo · A1 锚点配色小样</title>
+  <link rel="stylesheet" href="../A0画布主线_V02/画板.css">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #17181b; font-family: Arial, 'Microsoft YaHei', sans-serif; }
+    a { color: inherit; }
+    h1 { margin: 0; }
+    .board { --mono: Consolas, monospace; --fg: #f1f1f0; --soft: #c2c3c6; --guide: #ffffff24; --mark: #b6b9c0; background: #17181b; }
+    .board ::selection { color: #17181b; }
+    .rail button[aria-pressed=true] .check { box-shadow: inset 0 0 0 2px #17181b; }
+    .selection-ink { opacity: 0; pointer-events: none; }
+    .board[data-selected] .selection-ink { opacity: 1; }
+    .board .anchor { position: absolute; left: var(--anchor-x, 50%); top: var(--anchor-y, 50%); transform: translate(-50%, -50%); display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 0; background: transparent; cursor: pointer; }
+    .anchor-icon { width: 10px; height: 10px; border: 1px solid #17181b; background: #b6b9c0; outline: 1px solid #b6b9c0; outline-offset: 3px; }
+    .anchor:hover .anchor-icon, .anchor:focus-visible .anchor-icon { outline-offset: 6px; }
+    .board .anchor:focus-visible { outline: 1px solid var(--mark); }
+    .board[data-selected] .anchor-icon { background: #f76ea9; outline-color: #f76ea9; }
+    @media (prefers-reduced-motion: no-preference) { .selection-ink { transition: opacity 160ms ease; } }
+  </style>
+</head>
+<body>
+<main>
+  <section class="board" aria-labelledby="tagline">
+    <div class="guides" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <header class="bar">
+      <b class="signature" lang="en">Migo<span>.</span></b>
+      <span class="practice" lang="en">Independent<br>Creative Practice</span>
+      <nav aria-label="首屏导航"><a href="../A0画布主线_V02/index.html#work">精选作品 <span aria-hidden="true">↘</span></a></nav>
+    </header>
+    <div class="field">
+      <svg viewBox="0 0 1400 370" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="4" height="4" fill="#777a83"/></pattern>
+          <pattern id="blue" href="#grain"><rect x="1" y="1" width="4" height="4" fill="#639fff"/></pattern>
+          <pattern id="pink" href="#grain"><rect x="1" y="1" width="4" height="4" fill="#f76ea9"/></pattern>
+          <clipPath id="left-color"><rect x="731" width="85" height="150"/></clipPath>
+          <clipPath id="right-color"><rect x="816" width="85" height="150"/></clipPath>
+          <path id="curve" d="M-95 356 C170 356 230 88 412 88 C558 88 407 306 531 306 C615 306 719 47 816 47 C945 47 747 285 889 285 C1030 285 1025 112 1173 112 C1298 112 1300 195 1495 120"/>
+        </defs>
+        <g fill="none" stroke-width="50">
+          <use href="#curve" stroke="url(#grain)"/>
+          <g class="selection-ink">
+            <use href="#curve" stroke="url(#blue)" clip-path="url(#left-color)"/>
+            <use href="#curve" stroke="url(#pink)" clip-path="url(#right-color)"/>
+          </g>
+        </g>
+        <g class="handles" stroke="#8b8d95" fill="#17181b" stroke-width="1.2">
+          <path d="M292 88h240 M722 47h196 M1085 112h170" fill="none"/>
+          <circle cx="292" cy="88" r="3"/><circle cx="532" cy="88" r="3"/><circle cx="722" cy="47" r="3"/><circle cx="918" cy="47" r="3"/><circle cx="1085" cy="112" r="3"/><circle cx="1255" cy="112" r="3"/>
+          <path d="M408 84h8v8h-8z M1169 108h8v8h-8z" fill="#b6b9c0"/>
+        </g>
+      </svg>
+      <button class="anchor" type="button" aria-label="中央锚点" aria-pressed="false" title="中央锚点"><span class="anchor-icon" aria-hidden="true"></span></button>
+    </div>
+    <div class="statement"><h1 id="tagline" lang="en">Think Clearly.<br>Create Differently.</h1><p>用设计的眼光观察世界，<br>用创造的方式表达想法。</p></div>
+    <div class="rail"><span class="plate">01 <b>/</b> 创作画板</span><button class="guide-toggle" type="button" aria-pressed="true"><span class="check" aria-hidden="true"></span>辅助线</button><a href="../A0画布主线_V02/index.html#work">向下看作品 <span aria-hidden="true">↓</span></a></div>
+  </section>
+</main>
+<script>
+  const board = document.querySelector('.board');
+  const field = board.querySelector('.field');
+  const svg = field.querySelector('svg');
+  const anchor = field.querySelector('.anchor');
+  const guides = board.querySelector('.guide-toggle');
+
+  function placeAnchor() {
+    const point = new DOMPoint(816, 47).matrixTransform(svg.getScreenCTM());
+    const bounds = field.getBoundingClientRect();
+    anchor.style.setProperty('--anchor-x', (point.x - bounds.left) + 'px');
+    anchor.style.setProperty('--anchor-y', Math.max(24, point.y - bounds.top) + 'px');
+  }
+
+  anchor.addEventListener('click', () => {
+    const selected = board.toggleAttribute('data-selected');
+    anchor.setAttribute('aria-pressed', String(selected));
+  });
+  guides.addEventListener('click', () => {
+    const hidden = board.classList.toggle('no-guides');
+    guides.setAttribute('aria-pressed', String(!hidden));
+  });
+  placeAnchor();
+  new ResizeObserver(placeAnchor).observe(field);
+</script>
+</body>
+</html>
