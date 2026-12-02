@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960" role="img" aria-labelledby="title desc">
+  <title id="title">Migo / A1 基础视觉审阅板</title>
+  <desc id="desc">上半部比较三种黑白署名和 24 像素的小尺寸效果；下半部对照深色画板的蓝色默认路径和局部玫红悬停状态。</desc>
+  <defs>
+    <pattern id="blue" width="7" height="7" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="4" height="4" fill="#639fff"/></pattern>
+    <pattern id="pink" width="7" height="7" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="4" height="4" fill="#f76ea9"/></pattern>
+    <path id="trace" d="M0 102 C92 102 128 22 212 22 C280 22 210 117 282 117 C346 117 362 32 432 32 C488 32 454 95 510 95 C553 95 592 63 636 55"/>
+    <clipPath id="local"><circle cx="284" cy="108" r="49"/></clipPath>
+    <g id="anchor" stroke="#9a9ca4" stroke-width="1" fill="#17181b">
+      <path d="M165 22h94"/><circle cx="165" cy="22" r="3"/><circle cx="259" cy="22" r="3"/><rect x="208" y="18" width="8" height="8" fill="#b6b9c0"/>
+    </g>
+  </defs>
+  <rect width="1440" height="960" fill="#eeefea"/>
+  <g font-family="Arial, Microsoft YaHei, sans-serif" fill="#17181b">
+    <g font-family="Consolas, monospace" font-size="17" fill="#50534e"><text x="60" y="58">MIGO / PROJECT A</text><text x="1380" y="58" text-anchor="end">IDENTITY STUDY / A1.01</text></g>
+    <path d="M60 80H1380M60 199H1380M60 466H1380M490 199V466M950 199V466" stroke="#a7aaa3" fill="none"/>
+    <text x="60" y="156" font-size="66" font-weight="700">先读名字，再看轨迹。</text>
+    <text x="1380" y="157" text-anchor="end" font-size="19" fill="#50534e">基础视觉审阅 · 未定稿</text>
+    <g font-size="18" fill="#50534e"><text x="60" y="235">01 / 紧凑小写</text><text x="520" y="235">02 / 展开大写</text><text x="980" y="235">03 / 混排署名</text><text x="1380" y="235" text-anchor="end">推荐</text></g>
+    <g font-size="106" font-weight="700"><text x="60" y="356">migo</text><text x="520" y="356" letter-spacing="6">MIGO</text><text x="980" y="356">Migo</text></g>
+    <path d="M60 405H460M520 405H920M980 405H1380" stroke="#c3c5be"/>
+    <g font-size="24" font-weight="700"><text x="60" y="442">migo</text><text x="520" y="442" letter-spacing="1.35">MIGO</text><text x="980" y="442">Migo</text></g>
+    <text x="1380" y="442" text-anchor="end" font-size="15" fill="#50534e">24 PX / 独立署名</text>
+    <rect x="60" y="510" width="1320" height="362" fill="#17181b"/>
+    <path d="M100 510V872M720 510V872M1340 510V872M60 589H1380M60 768H1380M60 825H1380" stroke="#393b40" fill="none"/>
+    <g fill="#f1f1f0" font-size="24" font-weight="700"><text x="100" y="562">Migo</text><text x="756" y="562">Migo</text></g>
+    <g fill="#b6b9c0" font-size="16"><text x="681" y="562" text-anchor="end">01 / 默认</text><text x="1340" y="562" text-anchor="end">02 / 悬停</text><text x="100" y="855">画板 #17181B　路径 #639FFF</text><text x="756" y="855">局部强调 #F76EA9</text></g>
+    <g fill="none" stroke-width="29">
+      <g transform="translate(115 624) scale(.86)"><use href="#trace" stroke="url(#blue)"/><use href="#anchor"/></g>
+      <g transform="translate(771 624) scale(.86)"><use href="#trace" stroke="url(#blue)"/><use href="#trace" stroke="url(#pink)" clip-path="url(#local)"/><use href="#anchor"/></g>
+    </g>
+    <g fill="#f1f1f0" font-size="25" font-weight="700"><text x="100" y="804">Think Clearly. Create Differently.</text><text x="756" y="804">Think Clearly. Create Differently.</text></g>
+    <text x="60" y="921" font-size="17" fill="#50534e">上：只比较字样　/　下：同一排版，不同交互状态</text>
+  </g>
+</svg>
