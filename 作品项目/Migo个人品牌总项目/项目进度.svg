@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="680" height="240" viewBox="0 0 680 240" role="img" aria-labelledby="progress-title progress-desc" lang="zh-CN" xml:lang="zh-CN" font-family="system-ui, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif">
   <title id="progress-title">Migo 品牌设计与个人作品集网站进度</title>
-  <desc id="progress-desc">截至 2026-12-02，Migo 品牌体系 V1.1 已整理：个人创意品牌定位、主张、标语、受众、内容与发展方向已确认。编辑式极简主义与趣味元素为视觉方向。A0 已选画布为主、编辑动作和索引为辅；A1 已选独立混排署名，黑白阶段矢量已交付，精修字形、正式 Logo、品牌色和字体未定稿，未接入网站。Beedog 已定位为品牌角色，标准形象未定；AC3 维持归档，观察点仍属此前探索。旧中文品牌故事的认可保留，官网文案与双语细则待确认。概念样稿保留，品牌应用尚未启动。网站规划已验收，三版线框已发布预览，NED V02 已审阅。NED V03 的项目概述与分工、八图总览两处优化已接入网站审阅稿；NED V03 独立完整稿（品牌故事、高级 A+、Banner 与案例复盘）已归档至 GitHub，待用户视觉审阅，未发布到个人网站；Migo — Visual practice 已按导航 V02 扩为全站结构样稿，待审阅，未接入官网。正式前端未初始化、正式部署未开始。</desc>
+  <desc id="progress-desc">截至 2026-12-02，Migo 品牌体系 V1.1 已整理：个人创意品牌定位、主张、标语、受众、内容与发展方向已确认。编辑式极简主义与趣味元素为视觉方向。A0 已选画布为主、编辑动作和索引为辅；A1 已选独立混排署名，黑白阶段矢量已交付；Project A 主视觉封面 V01 已制作、待审阅。精修字形、正式 Logo、品牌色和字体未定稿，未接入网站。Beedog 已定位为品牌角色，标准形象未定；AC3 维持归档，观察点仍属此前探索。旧中文品牌故事的认可保留，官网文案与双语细则待确认。概念样稿保留，品牌应用尚未启动。网站规划已验收，三版线框已发布预览，NED V02 已审阅。NED V03 的项目概述与分工、八图总览两处优化已接入网站审阅稿；NED V03 独立完整稿（品牌故事、高级 A+、Banner 与案例复盘）已归档至 GitHub，待用户视觉审阅，未发布到个人网站；Migo — Visual practice 已按导航 V02 扩为全站结构样稿，待审阅，未接入官网。正式前端未初始化、正式部署未开始。</desc>
   <rect width="680" height="240" rx="8" fill="#FFFFFF"/>
 
   <text x="24" y="29" font-size="15" font-weight="650" fill="#2C2C2A">Project A · 品牌设计（AIGC）</text>
@@ -24,7 +24,7 @@
     <g transform="translate(411 42)">
       <rect width="116" height="60" rx="8" fill="#FAEEDA" stroke="#854F0B"/>
       <text x="58" y="21" font-weight="650" fill="#633806">品牌识别</text>
-      <text x="58" y="41" fill="#854F0B">A1 阶段稿已交付</text>
+      <text x="58" y="41" fill="#854F0B">A1 封面 V01 待审</text>
     </g>
     <g transform="translate(540 42)">
       <rect width="116" height="60" rx="8" fill="#FAEEDA" stroke="#854F0B"/>
