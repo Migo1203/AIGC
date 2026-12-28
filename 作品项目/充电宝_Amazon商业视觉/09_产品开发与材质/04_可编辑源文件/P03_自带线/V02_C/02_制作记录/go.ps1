@@ -1,0 +1,3 @@
+$ErrorActionPreference='Stop';$D=$PSScriptRoot;$P=Split-Path -Parent $D;$src=Join-Path (Split-Path -Parent $P) 'V02\P03_Cable_V02.blend';$env:PYTHONUTF8='1';$env:BLENDERMCP_NO_UPDATE_CHECK='1';$exe='D:\Software\Blender Foundation\Blender 5.0\blender.exe'; $mode=$args[0]; foreach ($item in $args[1..($args.Count-1)]){
+ $log="$D\$item-$mode.log"; $file=$src;$script="$D\dock.py";if($mode -eq 'render'){$file="$P\P03_Dock_$item.blend";$script="$D\inspect_pose.py"}; & $exe -b --factory-startup --disable-autoexec $file --python-exit-code 1 --python $script -- $item $mode strict *> $log;Get-Content $log -Tail 12;if($LASTEXITCODE){break}
+}
