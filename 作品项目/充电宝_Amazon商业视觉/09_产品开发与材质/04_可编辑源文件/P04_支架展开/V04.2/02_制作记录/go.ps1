@@ -1,0 +1,2 @@
+$ErrorActionPreference='Stop'; $env:PYTHONUTF8='1'; $env:BLENDERMCP_NO_UPDATE_CHECK='1';$d=$PSScriptRoot; $src="$d/../../V04.1/P04_Stand_V04_1.blend"; if ($args[0] -eq 'final') {$src="$d/../P04_Stand_V04_2.blend"}; $log="$d/$($args[0]).log"; & 'D:/Software/Blender Foundation/Blender 5.0/blender.exe' -b --factory-startup --disable-autoexec -t 16 $src --python-exit-code 1 --python "$d/place.py" -- @args *> $log; gc $log -Tail 65; exit $LASTEXITCODE
+
