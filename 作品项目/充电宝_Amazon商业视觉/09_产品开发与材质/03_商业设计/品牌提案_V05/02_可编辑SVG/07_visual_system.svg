@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1800" height="1110" viewBox="0 0 1800 1110"><rect width="100%" height="100%" fill="#F8F6F0"/>
+<g id="heading">
+<rect x="87" y="75" width="6" height="20" fill="#B3402E"/>
+<text x="109.00" y="94" fill="#421F23" font-family="Consolas" font-weight="400" font-style="normal" font-size="24" textLength="467.40" lengthAdjust="spacingAndGlyphs">PROJECT 03   /   VISUAL DIRECTION</text>
+<text x="1518.00" y="94" fill="#222120" font-family="Consolas" font-weight="400" font-style="normal" font-size="23" textLength="187.50" lengthAdjust="spacingAndGlyphs">V05   /   25.12</text>
+<rect x="87" y="131" width="1626" height="1" fill="#BCB5AC"/>
+</g>
+<g id="type">
+<text x="87.00" y="205" fill="#421F23" font-family="Microsoft YaHei" font-weight="700" font-style="normal" font-size="30" textLength="232.00" lengthAdjust="spacingAndGlyphs">01     标题与信息</text>
+<text x="74.00" y="390" fill="#222120" font-family="Swis721 BT" font-weight="700" font-style="normal" font-size="185" textLength="703.00" lengthAdjust="spacingAndGlyphs">One less</text>
+<text x="80.00" y="550" fill="#421F23" font-family="Times New Roman" font-weight="400" font-style="italic" font-size="165" textLength="812.50" lengthAdjust="spacingAndGlyphs">thing to pack.</text>
+<text x="86.00" y="661" fill="#605B55" font-family="Arial" font-weight="400" font-style="normal" font-size="26" textLength="552.00" lengthAdjust="spacingAndGlyphs">Swis721 BT Bold    +    Times New Roman Italic</text>
+<text x="87.00" y="730" fill="#222120" font-family="Consolas" font-weight="400" font-style="normal" font-size="32" textLength="717.50" lengthAdjust="spacingAndGlyphs">USB-C    /    GRAPHITE     01    02    03</text>
+<text x="87.00" y="779" fill="#605B55" font-family="Arial" font-weight="400" font-style="normal" font-size="25" textLength="217.50" lengthAdjust="spacingAndGlyphs">Consolas    /    Arial</text>
+</g>
+<g id="stroke-study">
+<text x="1060.00" y="205" fill="#421F23" font-family="Microsoft YaHei" font-weight="700" font-style="normal" font-size="30" textLength="202.00" lengthAdjust="spacingAndGlyphs">02     清单划线</text>
+<text x="1063.00" y="362" fill="#605B55" font-family="Consolas" font-weight="400" font-style="normal" font-size="33" textLength="36.00" lengthAdjust="spacingAndGlyphs">03</text>
+<text x="1173.00" y="365" fill="#222120" font-family="Arial" font-weight="400" font-style="normal" font-size="78" textLength="360.50" lengthAdjust="spacingAndGlyphs">Extra cable</text>
+<g id="cross-out">
+<polygon fill="#B3402E" points="1153.0,346.7 1185.9,343.6 1251.6,343.6 1379.0,332.5 1498.2,329.4 1564.0,324.6 1549.6,334.1 1416.0,338.8 1333.8,340.4 1206.4,351.5 1161.2,353.1"/>
+<polyline points="1177.7,358.9 1325.6,343.2 1510.6,334.2" fill="none" stroke="#B3402E" stroke-width="2" stroke-linejoin="round"/>
+</g>
+<text x="1060.00" y="459" fill="#222120" font-family="Microsoft YaHei" font-weight="400" font-style="normal" font-size="28" textLength="504.00" lengthAdjust="spacingAndGlyphs">划去额外要带的东西，不划掉产品功能。</text>
+</g>
+<g id="colour-study">
+<text x="1060.00" y="594" fill="#421F23" font-family="Microsoft YaHei" font-weight="700" font-style="normal" font-size="30" textLength="142.00" lengthAdjust="spacingAndGlyphs">03     用色</text>
+<rect x="1060" y="641" width="151" height="86" fill="#F6F2EA"/>
+<text x="1060.00" y="775" fill="#222120" font-family="Microsoft YaHei" font-weight="400" font-style="normal" font-size="24" textLength="48.00" lengthAdjust="spacingAndGlyphs">纸白</text>
+<text x="1060.00" y="813" fill="#605B55" font-family="Consolas" font-weight="400" font-style="normal" font-size="22" textLength="84.00" lengthAdjust="spacingAndGlyphs">#F6F2EA</text>
+<rect x="1224" y="641" width="151" height="86" fill="#222120"/>
+<text x="1224.00" y="775" fill="#222120" font-family="Microsoft YaHei" font-weight="400" font-style="normal" font-size="24" textLength="48.00" lengthAdjust="spacingAndGlyphs">石墨</text>
+<text x="1224.00" y="813" fill="#605B55" font-family="Consolas" font-weight="400" font-style="normal" font-size="22" textLength="84.00" lengthAdjust="spacingAndGlyphs">#222120</text>
+<rect x="1388" y="641" width="151" height="86" fill="#421F23"/>
+<text x="1388.00" y="775" fill="#222120" font-family="Microsoft YaHei" font-weight="400" font-style="normal" font-size="24" textLength="48.00" lengthAdjust="spacingAndGlyphs">酒红</text>
+<text x="1388.00" y="813" fill="#605B55" font-family="Consolas" font-weight="400" font-style="normal" font-size="22" textLength="84.00" lengthAdjust="spacingAndGlyphs">#421F23</text>
+<rect x="1552" y="641" width="151" height="86" fill="#B3402E"/>
+<text x="1552.00" y="775" fill="#222120" font-family="Microsoft YaHei" font-weight="400" font-style="normal" font-size="24" textLength="48.00" lengthAdjust="spacingAndGlyphs">朱砂</text>
+<text x="1552.00" y="813" fill="#605B55" font-family="Consolas" font-weight="400" font-style="normal" font-size="22" textLength="84.00" lengthAdjust="spacingAndGlyphs">#B3402E</text>
+</g>
+<rect x="87" y="866" width="1626" height="1" fill="#BCB5AC"/>
+<g id="notes">
+<text x="87.00" y="941" fill="#421F23" font-family="Microsoft YaHei" font-weight="700" font-style="normal" font-size="30" textLength="202.00" lengthAdjust="spacingAndGlyphs">04     使用原则</text>
+<text x="87.00" y="1019" fill="#222120" font-family="Microsoft YaHei" font-weight="400" font-style="normal" font-size="31" textLength="1271.00" lengthAdjust="spacingAndGlyphs">首屏看整机，第二眼看懂挂绳。清单用于出门场景，不代替配件表。接头色暂不跟随品牌色。</text>
+</g>
+</svg>

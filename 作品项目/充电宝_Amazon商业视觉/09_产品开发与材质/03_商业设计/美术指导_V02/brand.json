@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "brand_id": "rovlo-concept",
+  "revision": "draft-02",
+  "status": "hypothesis",
+  "defaults": {
+    "style": {
+      "palette_roles": {
+        "ink": "#191B1D",
+        "background": "#F4F2ED",
+        "graphicAccent": "#EF6326",
+        "screenOnly": "#53D6E4"
+      },
+      "typography": {
+        "heading": "Swis721 BT Bold / Arial Bold",
+        "body": "Arial",
+        "label": "Consolas"
+      },
+      "icons": "Copper-orange break in the last O; no extra device icons.",
+      "spacing": "Trial margin 6% of short side",
+      "photography": "Soft raking light, one daily action at a time",
+      "avoid": [
+        "unverified claims",
+        "artificial glowing cable",
+        "exposed storage recess macro"
+      ]
+    },
+    "voice": {
+      "tone": "concrete, everyday, one benefit at a time",
+      "avoid": [
+        "invented data",
+        "unverified compatibility"
+      ]
+    },
+    "glossary": [],
+    "assets": []
+  },
+  "series": {}
+}

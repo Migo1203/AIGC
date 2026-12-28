@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="900" viewBox="0 0 720 900"><rect width="100%" height="100%" fill="#FAF6EF"/>
+<g id="headline">
+<rect x="0" y="0" width="720" height="16" fill="#421F23"/>
+<rect x="65" y="84" width="6" height="20" fill="#B3402E"/>
+<text x="87.00" y="103" fill="#421F23" font-family="Consolas" font-weight="400" font-style="normal" font-size="24" textLength="183.40" lengthAdjust="spacingAndGlyphs">BEFORE YOU GO</text>
+<text x="61.00" y="242" fill="#222120" font-family="Swis721 BT" font-weight="700" font-style="normal" font-size="111" textLength="425.50" lengthAdjust="spacingAndGlyphs">One less</text>
+<text x="64.00" y="350" fill="#421F23" font-family="Times New Roman" font-weight="400" font-style="italic" font-size="103" textLength="511.50" lengthAdjust="spacingAndGlyphs">thing to pack.</text>
+</g>
+<g id="packing-list">
+<rect x="66" y="432" width="590" height="1" fill="#BCB5AC"/>
+<text x="66.00" y="494" fill="#605B55" font-family="Consolas" font-weight="400" font-style="normal" font-size="23" textLength="26.00" lengthAdjust="spacingAndGlyphs">01</text>
+<text x="189.00" y="496" fill="#222120" font-family="Arial" font-weight="400" font-style="normal" font-size="38" textLength="107.50" lengthAdjust="spacingAndGlyphs">Phone</text>
+<rect x="66" y="524" width="590" height="1" fill="#BCB5AC"/>
+<text x="66.00" y="586" fill="#605B55" font-family="Consolas" font-weight="400" font-style="normal" font-size="23" textLength="26.00" lengthAdjust="spacingAndGlyphs">02</text>
+<text x="189.00" y="588" fill="#222120" font-family="Arial" font-weight="400" font-style="normal" font-size="38" textLength="195.50" lengthAdjust="spacingAndGlyphs">Power bank</text>
+<rect x="66" y="616" width="590" height="1" fill="#BCB5AC"/>
+<text x="66.00" y="678" fill="#605B55" font-family="Consolas" font-weight="400" font-style="normal" font-size="23" textLength="26.00" lengthAdjust="spacingAndGlyphs">03</text>
+<text x="189.00" y="680" fill="#222120" font-family="Arial" font-weight="400" font-style="normal" font-size="38" textLength="184.50" lengthAdjust="spacingAndGlyphs">Extra cable</text>
+<rect x="66" y="708" width="590" height="1" fill="#BCB5AC"/>
+<g id="cross-out">
+<polygon fill="#B3402E" points="176.0,671.5 193.2,669.8 227.7,669.8 294.5,664.0 357.0,662.4 391.5,659.9 384.0,664.9 313.9,667.3 270.8,668.2 204.0,674.0 180.3,674.8"/>
+<polyline points="188.9,677.8 266.5,669.6 363.5,664.9" fill="none" stroke="#B3402E" stroke-width="2" stroke-linejoin="round"/>
+</g>
+</g>
+<text x="66.00" y="793" fill="#222120" font-family="Arial" font-weight="400" font-style="normal" font-size="35" textLength="418.50" lengthAdjust="spacingAndGlyphs">The carry loop doubles as a</text>
+<text x="66.00" y="838" fill="#222120" font-family="Arial" font-weight="400" font-style="normal" font-size="35" textLength="346.50" lengthAdjust="spacingAndGlyphs">USB-C charging cable.</text>
+</svg>

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "brand_id": "rovlo-concept",
+  "revision": "draft-01",
+  "status": "hypothesis",
+  "defaults": {
+    "style": {
+      "palette_roles": {
+        "body": "#191C20",
+        "graphite": "#303338",
+        "light": "#F3F1EC",
+        "accent": "#E96B2B",
+        "display_only": "#53D6E4"
+      },
+      "typography": {
+        "heading": "Arial Bold",
+        "body": "Arial Regular"
+      },
+      "icons": "Subtle orange segment in the last O",
+      "spacing": "Trial margin 6% of short side",
+      "photography": "Soft raking light, one daily action at a time",
+      "avoid": [
+        "unverified claims",
+        "artificial glowing cable",
+        "exposed storage recess macro"
+      ]
+    },
+    "voice": {
+      "tone": "concrete, everyday, one benefit at a time",
+      "avoid": [
+        "invented data",
+        "unverified compatibility"
+      ]
+    },
+    "glossary": [],
+    "assets": []
+  },
+  "series": {}
+}
