@@ -1,6 +1,6 @@
 # PROJECT 03｜充电宝 · Amazon 商业视觉与交互案例
 
-**MELDAN｜V12 主标、V13 LD A 与石墨黑 V05 已采用** · [品牌资产与建模文件](10_MELDAN品牌定稿与机身应用/README.md)
+**MELDAN Loop 10K · L10** · [四款 V08 建模与铭牌](10_MELDAN品牌定稿与机身应用/M01_白底整机/V08/README.md) · [品牌资产与建模文件](10_MELDAN品牌定稿与机身应用/README.md)
 
 **2026-12-29 · P05 V04 已整合，P06 采用 G 浅玫瑰金 V09。** [进入产品开发归档](09_产品开发与材质/README.md) · [CBCA 对应原片](09_产品开发与材质/04_可编辑源文件/P05_材质与配色/README.md) · [品牌提案 V06](08_品牌提案_V06_RefinedUtility/README.md)
 
